@@ -1,0 +1,25 @@
+# 深澜校园网认证配置
+# 复制为 srun.conf 后填写。srun.conf 已在 .gitignore 中，不会被提交。
+
+# 认证服务器地址（不要带结尾斜杠）
+PORTAL=http://10.110.74.91
+
+# 认证设备号，在认证页地址栏的 ac_id 参数里
+AC_ID=4
+
+# 账号
+USERNAME=your_student_id
+
+# 密码
+PASSWORD=your_password
+
+# 运营商后缀，按登录页下拉框填写，没有下拉框就留空
+#   @cmcc     中国移动
+#   @chinanet 中国电信
+#   @unicom   中国联通
+#   @xn       校内网
+DOMAIN=@cmcc
+
+# 夜间静默时段：这段时间完全不发认证请求（不需要就删掉这两行）
+NIGHT_START=23:30
+NIGHT_END=06:00
