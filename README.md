@@ -1,4 +1,4 @@
-# srun-openwrt
+# zjxuAutoSrun
 
 OpenWrt 路由器上的**深澜（Srun）校园网自动认证**。装在路由器上认证一次，家里/宿舍所有设备（手机、电脑、电视、平板）都不用再手动登录。
 
@@ -41,7 +41,7 @@ OpenWrt 路由器上的**深澜（Srun）校园网自动认证**。装在路由�
 **1. 把整个目录传到路由器**
 
 ```bash
-scp -r srun-openwrt root@192.168.1.1:/root/
+scp -r zjxuAutoSrun root@192.168.1.1:/root/
 ```
 
 Windows 下用 PowerShell 也一样，`scp` 是系统自带的。
@@ -50,7 +50,7 @@ Windows 下用 PowerShell 也一样，`scp` 是系统自带的。
 
 ```bash
 ssh root@192.168.1.1
-cd /root/srun-openwrt
+cd /root/zjxuAutoSrun
 sh install.sh
 ```
 
@@ -188,7 +188,7 @@ python3 srun_auth.py --force
 ## 项目结构
 
 ```
-srun-openwrt/
+zjxuAutoSrun/
 ├── srun_auth.py          主程序（认证 + 轮询 + 夜间静默）
 ├── srun.conf.example     配置模板
 ├── install.sh            一键安装（OpenWrt）
@@ -211,7 +211,7 @@ srun-openwrt/
 ## 卸载
 
 ```bash
-cd /root/srun-openwrt && sh uninstall.sh
+cd /root/zjxuAutoSrun && sh uninstall.sh
 ```
 
 ## 适配其他学校
